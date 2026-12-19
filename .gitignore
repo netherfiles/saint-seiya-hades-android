@@ -1,0 +1,16 @@
+*.apk
+*.aab
+*.so
+*.o
+*.iso
+*.chd
+*.bin
+*.cue
+SLES_*
+SLUS_*
+build/
+app/build/
+.gradle/
+local.properties
+*.log
+android/thirdparty/SDL3-*/
