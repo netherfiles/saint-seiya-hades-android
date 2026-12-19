@@ -2,7 +2,7 @@
 
 Recompilação estática do jogo de PS2 (SLES-54162, versão brasileira dublada por fãs) para Android ARM64.
 
-**Feito por 73suave (@netherfiles).**
+**Feito por 73suave (@netherfiles).** Instagram @73suave_ [https://www.instagram.com/73suave_](https://www.instagram.com/73suave_)
 
 ## Instalação
 1. Baixe o APK da release 1.0 e instale (Android ARM64).
